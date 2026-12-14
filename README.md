@@ -46,3 +46,6 @@ chmod +x ubn2cameramd.sh
 ```bash
 ./ubn2cameramd.sh
 ```
+
+## Licence
+BANKON License: see [LICENSE](LICENSE). This software is under [MIT](LICENSE.MIT).
